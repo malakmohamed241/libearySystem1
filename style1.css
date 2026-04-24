@@ -1,0 +1,30 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.tabs button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.tab {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 15px;
+}
